@@ -1,0 +1,79 @@
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    row-gap: 3rem;
+}
+
+.card {
+    width: 40vw;
+    background: linear-gradient(
+        hsl(310, 50%, 85%), 
+        hsl(310, 50%, 90%)
+    );
+    padding: 2rem;
+    border-radius: 3rem;
+    cursor: pointer;
+    &:hover {
+        outline: 1px solid hsl(310, 100%, 80%);
+    }
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    margin-bottom: 2rem;
+}
+
+.card-elements {
+    display: grid;
+    grid-template-rows: repeat(2, 1fr);
+    grid-template-columns: 1.7fr .3fr;
+    row-gap: 2rem;
+}
+
+.card-title {
+    grid-column: 1;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.card-price {
+    grid-row: 2;
+    font-size: 2rem;
+    color: hsl(310, 50%, 20%)
+
+}
+
+.card-add {
+    grid-column: 2;
+    grid-row: 2;
+    border: none;
+    background-color: hsl(120, 100%, 40%);
+    font-size: 1.5rem;
+    color: #fff;
+    border-radius: .5rem;
+    cursor: pointer;
+
+    &:hover {background-color: hsl(120, 100%, 35%);}
+    &:active {background-color: hsl(120, 100%, 30%);}
+}
+
+
+@media (min-width: 950px) {
+    .card {
+        width: 30vw;
+    }
+}
+@media (min-width: 1150px) {
+    .card {
+        width: 25vw;
+    }
+}
+
+@media (min-width: 1400px) {
+    .card {
+        width: 20vw;
+    }
+}
+
